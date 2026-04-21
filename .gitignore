@@ -1,0 +1,23 @@
+# Cursor IDE workspace settings (per-machine, not shared)
+.cursor/
+.cursor/mcp.json
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# VS Code (if ever added)
+.vscode/
+
+# Draw.io working files (keep only committed .drawio artefacts if explicitly added)
+*.drawio.bkp
+
+# Local env
+.env
+.env.local
